@@ -10,5 +10,5 @@ More specifically, Altia will drive the processes and application environment, a
 
 ### Current Status
 
-All code is mostly research at the moment. There is a number of base components that work, and probably won't be changed in the near future. The specifics about how everything work, can be found here[link] 
+All code is mostly research at the moment. There are a number of base components that work, and probably won't be changed in the near future. The specifics about how everything work, can be found here[link] 
 
